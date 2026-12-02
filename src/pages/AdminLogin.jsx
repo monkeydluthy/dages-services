@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { supabase } from '../lib/supabaseClient'
+import { markInternalTraffic } from '../lib/internalTraffic'
 
 const fieldClass = 'w-full rounded-md border border-brand/30 px-3 py-2.5 text-ink'
 
@@ -43,6 +44,7 @@ function AdminLogin() {
       return
     }
 
+    markInternalTraffic()
     navigate(afterLogin, { replace: true })
   }
 

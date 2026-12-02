@@ -9,7 +9,18 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-6JXHH4ND1Z');
+      // Internal-traffic flag (see src/lib/internalTraffic.js). A device is
+      // flagged by one visit with ?internal=1 (?internal=0 removes it) or by
+      // signing in at /admin/login; flagged visits carry traffic_type
+      // 'internal', which the GA4 data filter excludes.
+      var internalTraffic = false;
+      try {
+        var internalParam = new URLSearchParams(location.search).get('internal');
+        if (internalParam === '1') localStorage.setItem('dages_internal_traffic', '1');
+        else if (internalParam === '0') localStorage.removeItem('dages_internal_traffic');
+        internalTraffic = localStorage.getItem('dages_internal_traffic') === '1';
+      } catch (e) {}
+      gtag('config', 'G-6JXHH4ND1Z', internalTraffic ? { traffic_type: 'internal' } : {});
     </script>
     <script>
       // Hold the prerender snapshot until the gallery settles

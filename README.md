@@ -34,3 +34,12 @@ npm run build
 ```
 
 Netlify uses `dist` as the publish directory and `netlify/functions` for serverless functions.
+
+## Internal traffic (GA4)
+
+Our own visits are kept out of GA4. A device is flagged by one visit to any page with
+`?internal=1` (remove with `?internal=0`), or by signing in at `/admin/login`. Flagged
+visits send `traffic_type: internal`, which the property's Internal Traffic data filter
+excludes. The flag lives in that browser's storage: a cleared browser, a new device or a
+private window is unflagged until it visits with `?internal=1` again. Code:
+`index.html` (the Google tag snippet) and `src/lib/internalTraffic.js`.
