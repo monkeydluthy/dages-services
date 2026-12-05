@@ -1,5 +1,5 @@
-import { localBusinessJsonLd } from '../components/LocalBusinessSchema'
-import { SITE_ORIGIN } from '../config/pages'
+import { localBusinessJsonLd } from './localBusiness.js'
+import { SITE_ORIGIN } from '../config/pages.js'
 
 export function absoluteUrl(path) {
   return `${SITE_ORIGIN}${path}`
