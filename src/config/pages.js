@@ -153,22 +153,70 @@ export const servicePages = [
   },
   {
     slug: 'tree-trimming',
-    lastmod: '2026-11-12',
+    lastmod: '2026-12-04',
     jobType: 'Tree trimming',
     title: 'Tree Trimming in Plant City & Tampa Bay | Dages Services',
     metaDescription:
-      'Shape and thin trees so they stay healthy and clear of your house. Based in Plant City.',
+      'Tree trimming in Plant City and Tampa Bay. Limbs off the roof, deadwood out, palms cleaned up, and what we cut hauled away. Free estimates.',
     h1: 'Tree Trimming in Plant City & Tampa Bay',
     intro:
-      'We shape and thin trees so they stay healthy and off the roof. Storm and hazardous jobs go first, but trimming happens year-round.',
+      "We trim trees so they stay healthy and clear of the house. Dages Services is a family-run tree service based in Plant City. Send the job details and we'll call back the same business day.",
     sections: [
+      {
+        heading: 'When a trim is the right call',
+        body: "Most trees don't need cutting every year. These are the reasons people usually call us:",
+        bullets: [
+          'Limbs resting on the roof, rubbing the gutters, or growing into the pool cage',
+          'Dead or broken branches over a driveway, play area, or walkway',
+          'Branches hanging low over the driveway or the street',
+          'A canopy so thick that grass will not grow under it',
+          'Limbs that cross and rub against each other',
+          'You want the tree looked at before storm season',
+        ],
+        paragraphs: [
+          "If a tree needs more than a trim, we'll say so before we start. See [tree removal](/services/tree-removal).",
+        ],
+      },
       {
         heading: 'Clear of the house, still a tree',
         body: 'The goal is a tree that can take Tampa Bay weather without hanging over the house. We cut what needs to come off, not the whole canopy for the sake of it.',
+        paragraphs: [
+          'Cutting the whole top back to stubs is called topping. The University of Florida advises against it, because it harms the tree and leads to decay. A limb that has to be shortened is cut back to a side branch that can take over. See the [UF/IFAS Extension guide, Restoring Trees After a Hurricane](https://ask.ifas.ufl.edu/publication/EP300).',
+        ],
       },
       {
         heading: 'Deadwood while we are up there',
-        body: 'Dead limbs come out before they fall. If the tree needs more than a trim, we will say so before we start.',
+        body: 'Dead limbs come out before they fall. If dead branches are the only problem, that job has its own page: [deadwooding](/services/deadwooding).',
+      },
+      {
+        heading: 'Palms',
+        body: 'Palms are trimmed differently from other trees. University of Florida guidance is to take off only the fronds that are fully brown, and never to cut above a line from 9 to 3 on a clock face.',
+        paragraphs: [
+          'Stripping a palm down to a few upright fronds, often called a hurricane cut, does not protect it. The university reports that palms cut that way were more likely to have their tops snap off in past hurricane seasons. See [UF/IFAS Gardening Solutions, Pruning Palms](https://gardeningsolutions.ifas.ufl.edu/care/pruning/pruning-palms/).',
+        ],
+      },
+      {
+        heading: 'How a trimming job goes',
+        steps: [
+          'You send the job details. We call back the same business day.',
+          "We look at the tree and what's around it: the roof, fences, pool cage, and power lines. The estimate is free.",
+          'We trim what we agreed on.',
+          'We haul away what we cut.',
+        ],
+      },
+      {
+        heading: 'What affects the cost',
+        body: "We don't quote prices without seeing the job. What moves the number:",
+        bullets: [
+          'How many trees, and how big they are',
+          'How much has to come off',
+          'How close the limbs are to a house, fence, pool cage, or power lines',
+          'Whether equipment can get to the tree',
+          'How much there is to haul away',
+        ],
+        paragraphs: [
+          'If a limb is touching a power line, stay clear, treat the line as live, and call your electric utility before anyone goes near it. Then call us.',
+        ],
       },
     ],
     faqs: [
@@ -183,31 +231,92 @@ export const servicePages = [
         question: 'Do you quote before you cut?',
         answer: "Yes. Tell us the job and we'll quote it. No charge to come look.",
       },
+      {
+        id: 'callback',
+        question: 'How fast will someone call me back?',
+        answer: "The same business day. If it's an emergency, say so on the form.",
+      },
+      {
+        id: 'haul',
+        question: 'Do you haul away the branches?',
+        answer: 'Yes. We haul away what we cut.',
+      },
+      {
+        id: 'topping',
+        question: 'Can you just cut the top off to make the tree shorter?',
+        answer:
+          "Topping harms the tree, so we'd rather shorten the limbs that are the problem. If the tree is too big for where it stands, [removal](/services/tree-removal) may be the better answer, and we'll tell you.",
+      },
+      {
+        id: 'palms',
+        question: 'Do you trim palms?',
+        answer: 'Yes. Tell us how many palms and about how tall they are.',
+      },
+      {
+        id: 'roof',
+        question: 'A limb is already on my roof. Is that a trim?',
+        answer:
+          'If it is still attached and growing, yes. If it broke and fell, choose "Emergency today" on the form. See [storm cleanup](/services/storm-cleanup).',
+      },
     ],
     related: [
       { type: 'service', slug: 'deadwooding' },
       { type: 'service', slug: 'tree-removal' },
+      { type: 'service', slug: 'storm-cleanup' },
       { type: 'area', slug: 'plant-city' },
     ],
   },
   {
     slug: 'stump-grinding',
-    lastmod: '2026-11-12',
+    lastmod: '2026-12-04',
     jobType: 'Stump grinding',
     title: 'Stump Grinding in Plant City & Tampa Bay | Dages Services',
     metaDescription:
-      'Grind stumps below grade so you can use the yard again. Family-run tree service based in Plant City.',
+      'Stump grinding in Plant City and Tampa Bay. Stumps ground below grade so you can mow, replant, or build. After a removal or on its own. Free estimates.',
     h1: 'Stump Grinding in Plant City & Tampa Bay',
     intro:
-      'Stumps get ground below grade, not just cut off at the top, so you can replant or put in a patio. We can grind after a removal or come for the stump on its own.',
+      "Stumps get ground below grade, not just cut off at the top, so you can replant or put in a patio. We can grind after a removal or come for the stump on its own. Send the job details and we'll call back the same business day.",
     sections: [
+      {
+        heading: 'Why people have a stump ground',
+        bullets: [
+          "It's in the way of the mower, or someone could trip on it",
+          'You want grass, a patio, a shed, or a new tree where it stands',
+          'It keeps sending up new shoots',
+          'The tree died of rot. The University of Florida recommends taking out the stumps of dead trees, because the fungi that rot roots and trunks can live on in them. See [UF/IFAS, Remove stumps to reduce inoculum potential](https://hort.ifas.ufl.edu/woody/remove-stumps.shtml)',
+          'You are selling the house, or just tired of looking at it',
+        ],
+      },
       {
         heading: 'Below grade, then the yard is usable',
         body: 'We grind low enough that you are not left with a mound in the way of grass, a patio, or a new tree.',
+        paragraphs: [
+          'Grinding turns the stump into wood chips mixed with soil. Tell us what you plan to put there, because that decides how the spot should be left.',
+        ],
       },
       {
         heading: 'After a removal or as a stand-alone job',
-        body: 'If we took the tree down, ask about the stump while we are there. If the tree is already gone, we still come for the grind.',
+        body: 'If we took the tree down, ask about the stump while we are there. If the tree is already gone, we still come for the grind. See [tree removal](/services/tree-removal).',
+      },
+      {
+        heading: 'How a stump job goes',
+        steps: [
+          'You send the job details: how many stumps, about how wide, and where they are. Photos help. We call back the same business day.',
+          "We look at the stump and what's around it: fences, the driveway, the house, and how the machine gets to it. The estimate is free.",
+          'You tell us about anything buried near it that you know of, such as sprinkler lines, a septic tank, or cables.',
+          'We grind the stump below grade.',
+        ],
+      },
+      {
+        heading: 'What affects the cost',
+        body: "We don't quote prices without seeing the job. What moves the number:",
+        bullets: [
+          'How wide the stump is, and how many there are',
+          'Roots that run along the surface and need grinding too',
+          'Whether the machine can get to it, such as through a gate or a fenced back yard',
+          'What is next to it: a fence, a slab, a wall, or sprinkler lines',
+          'Whether the stump is part of a bigger job. See [lot clearing](/services/lot-clearing)',
+        ],
       },
     ],
     faqs: [
@@ -218,6 +327,11 @@ export const servicePages = [
           "Yes — stumps are ground below grade, not just cut off at the top, so the area's actually usable again.",
       },
       {
+        id: 'not-ours',
+        question: 'Another company cut the tree down. Will you grind the stump?',
+        answer: 'Yes. We come for the stump on its own.',
+      },
+      {
         id: 'haul',
         question: 'Do you haul debris?',
         answer: 'Yes. Stump grinding is on the list, and we haul what we cut.',
@@ -226,6 +340,17 @@ export const servicePages = [
         id: 'estimates',
         question: 'Do you offer free estimates?',
         answer: "Yes. Tell us the job and we'll quote it. No charge to come look.",
+      },
+      {
+        id: 'callback',
+        question: 'How fast will someone call me back?',
+        answer: 'The same business day.',
+      },
+      {
+        id: 'photos',
+        question: 'What should I send you?',
+        answer:
+          'How many stumps, about how wide each one is, and a photo that shows what is around them. You can add photos right after you send the form.',
       },
     ],
     related: [
